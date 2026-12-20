@@ -1,0 +1,5 @@
+# Format: Display Name | command
+Reload Polybar | pkill polybar; polybar main & polybar bottom &
+Edit Polybar Config | xdg-open ~/.config/polybar/config.ini
+Edit Custom Commands | xdg-open ~/.config/rofi/commands.txt
+Screenshot | ~/.config/polybar/scripts/screenshot.sh
